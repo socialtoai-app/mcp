@@ -2,7 +2,7 @@
 
 [![官网](https://img.shields.io/badge/官网-socialtoai.app-111111?style=flat-square)](https://socialtoai.app/zh/)
 [![MCP 地址](https://img.shields.io/badge/MCP-Streamable%20HTTP-2563eb?style=flat-square)](https://socialtoai.app/zh/mcp/)
-[![在线能力](https://img.shields.io/badge/实时可用接口-242%2B-16a34a?style=flat-square)](https://socialtoai.app/v1/capabilities)
+[![在线能力](https://img.shields.io/badge/实时可用接口-244%2B-16a34a?style=flat-square)](https://socialtoai.app/v1/capabilities)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md)
@@ -10,9 +10,25 @@
 **一个 MCP 地址 + 统一 REST API，打通国内外 18 个社媒平台与 2 大广告库。**
 让 ChatGPT、Claude、Claude Code、Cursor、Antigravity、Windsurf、Cline、Codex、Dify、扣子（Coze）、n8n、OpenClaw 与你的程序直接读取小红书、抖音、B 站、微博、知乎、快手、公众号、视频号、TikTok、Instagram、X、Reddit、YouTube、Facebook、Pinterest 等平台的公开帖子、评论、账号数据、无水印媒体和视频逐字稿——**按次计费，调用失败不扣费**。
 
-- **注册即送 100 免费积分**：在 [socialtoai.app/zh/sign-in/](https://socialtoai.app/zh/sign-in/) 用邮箱验证码或 Google 登录即可领取，免绑卡，积分永久有效。
-- **支持支付宝与银行卡**：Waffo 托管收银，**无需海外信用卡**，无月费订阅。
-- **242+ 实时可用接口**：免 Key 直接查看最新状态与定价 [`GET https://socialtoai.app/v1/capabilities`](https://socialtoai.app/v1/capabilities)。
+- **注册即送 50 免费积分**：在 [socialtoai.app/zh/sign-in/](https://socialtoai.app/zh/sign-in/) 用邮箱验证码或 Google 登录即可领取，免绑卡，积分永久有效。
+- **支持支付宝与银行卡**：Waffo 托管收银（`$5` 起，`$50` 加赠 33% / `$200` 加赠 67%），**无需海外信用卡**，无月费订阅。
+- **244+ 实时可用接口**：免 Key 直接查看最新状态与定价 [`GET https://socialtoai.app/v1/capabilities`](https://socialtoai.app/v1/capabilities)。
+
+### 一条命令 30 秒接入（不用手动建 Key）
+
+无需改 JSON 或手动复制 API Key，复制粘贴到终端回车并在浏览器点一下授权，自动接好 **Claude 桌面版 / Claude Code / Cursor / Windsurf / Antigravity**（[交互式接入向导](https://socialtoai.app/zh/start/)）：
+
+```bash
+# macOS / Linux
+curl -fsSL https://socialtoai.app/install.sh | bash
+```
+
+```powershell
+# Windows (PowerShell)
+irm https://socialtoai.app/install.ps1 | iex
+```
+
+> **小红书 + 抖音专项指南**：支持笔记/视频搜索、评论与楼中楼、博主资料与作品列表、视频逐字稿、`xhslink.cn` / `v.douyin.com` 短链解析，详见 [`socialtoai-app/xiaohongshu-douyin-mcp`](https://github.com/socialtoai-app/xiaohongshu-douyin-mcp)。
 
 ---
 
@@ -29,7 +45,7 @@
 **远程 MCP 地址（Streamable HTTP）：** `https://socialtoai.app/mcp`
 
 ### 方式一：API Key 配置（Cursor / Antigravity / Windsurf / Cline / Claude Code / Codex / OpenClaw / Cherry Studio）
-1. 登录 [socialtoai.app/zh/sign-in/](https://socialtoai.app/zh/sign-in/) 领取 **100 免费积分**；
+1. 登录 [socialtoai.app/zh/sign-in/](https://socialtoai.app/zh/sign-in/) 领取 **50 免费积分**；
 2. 在控制台 [API Keys](https://socialtoai.app/console/keys/) 创建一把 `stai_live_...` 密钥；
 3. 粘贴到客户端 MCP 配置文件（Google Antigravity 的 `~/.gemini/config/mcp_config.json` 中请将 `"url"` 写为 `"serverUrl"`）：
 
@@ -95,10 +111,11 @@
 
 | 档位 | 积分 | 常规单次（2 积分）折算 |
 |---|---:|---:|
-| **注册免费送** | **100** | 免费试用，免绑卡 |
+| **注册免费送** | **50** | 免费试用，免绑卡 |
+| **$5** | **1,500** | 入门尝鲜，约 ¥0.048 / 次 |
 | **$10** | **3,000** | 约 ¥0.048 / 次 |
-| **$50** | **20,000** | 约 ¥0.036 / 次 |
-| **$200** | **100,000** | 约 ¥0.029 / 次 |
+| **$50** | **20,000** | 约 ¥0.036 / 次（加赠 33%） |
+| **$200** | **100,000** | 约 ¥0.029 / 次（加赠 67%） |
 
-- 支持 **支付宝 / 银行卡**（自定义金额 $10～$2,000），失败调用 0 扣费，24 小时内凭句柄免费回读结果。
+- 支持 **支付宝 / 银行卡**（自定义金额 $5～$2,000），失败调用 0 扣费，24 小时内凭句柄免费回读结果。
 - 在线 Playground 试用：https://socialtoai.app/console/playground/ · 联系支持：`support@socialtoai.app`

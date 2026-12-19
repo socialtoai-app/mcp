@@ -2,7 +2,7 @@
 
 [![Website](https://img.shields.io/badge/Website-socialtoai.app-111111?style=flat-square)](https://socialtoai.app/)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-2563eb?style=flat-square)](https://socialtoai.app/mcp/)
-[![Capabilities](https://img.shields.io/badge/Live%20Endpoints-242%2B-16a34a?style=flat-square)](https://socialtoai.app/v1/capabilities)
+[![Capabilities](https://img.shields.io/badge/Live%20Endpoints-244%2B-16a34a?style=flat-square)](https://socialtoai.app/v1/capabilities)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
 
 [![socialtoai-app/mcp MCP server](https://glama.ai/mcp/servers/socialtoai-app/mcp/badges/score.svg)](https://glama.ai/mcp/servers/socialtoai-app/mcp)
@@ -12,9 +12,25 @@
 **One MCP server & REST API for 18 global + Chinese social media platforms and 2 ad libraries.**
 Let ChatGPT, Claude, Claude Code, Cursor, Antigravity, Windsurf, Cline, Codex, Dify, Coze, n8n, OpenClaw, and your scripts read live public posts, comments, profiles, trending feeds, watermark-free media, and video transcripts — **pay per call, failed calls cost 0**.
 
-- **100 Free Credits on Sign-up** — email OTP or Google sign-in at [socialtoai.app/sign-in/](https://socialtoai.app/sign-in/), no credit card required, credits never expire.
-- **Alipay & International Card** — prepaid USD credit packs via Waffo Checkout (no overseas credit card required).
-- **242+ Live Endpoints** — inspect real-time availability and credit costs free without a key at [`GET https://socialtoai.app/v1/capabilities`](https://socialtoai.app/v1/capabilities).
+- **50 Free Credits on Sign-up** — email OTP or Google sign-in at [socialtoai.app/sign-in/](https://socialtoai.app/sign-in/), no credit card required, credits never expire.
+- **Alipay & International Card** — prepaid USD credit packs via Waffo Checkout (from $5, bonus packs at $50 +33% / $200 +67%, no overseas credit card required).
+- **244+ Live Endpoints** — inspect real-time availability and credit costs free without a key at [`GET https://socialtoai.app/v1/capabilities`](https://socialtoai.app/v1/capabilities).
+
+### 30-Second One-Command Setup (No Manual API Keys)
+
+Auto-connect **Claude Desktop, Claude Code, Cursor, Windsurf & Antigravity** with a single command — no JSON editing or manual API key copying ([interactive wizard](https://socialtoai.app/start/)):
+
+```bash
+# macOS / Linux
+curl -fsSL https://socialtoai.app/install.sh | bash
+```
+
+```powershell
+# Windows (PowerShell)
+irm https://socialtoai.app/install.ps1 | iex
+```
+
+> **Xiaohongshu (RedNote / 小红书) & Douyin (抖音) Highlights**: Search notes/videos, read comments & replies, extract creator profiles & recent posts, pull video transcripts, and resolve `xhslink.cn` / `v.douyin.com` short links. See also [`socialtoai-app/xiaohongshu-douyin-mcp`](https://github.com/socialtoai-app/xiaohongshu-douyin-mcp).
 
 ---
 
@@ -36,7 +52,7 @@ Let ChatGPT, Claude, Claude Code, Cursor, Antigravity, Windsurf, Cline, Codex, D
 Add `https://socialtoai.app/mcp` as a remote MCP server. The server exposes full OAuth 2.0 discovery (`/.well-known/oauth-authorization-server`), dynamic client registration (`/oauth/register`), and 1-hour access tokens with automatic `refresh_token` rotation.
 
 ### Option B — API Key (Cursor, Antigravity, Windsurf, Cline, Claude Code, Codex, OpenClaw, Cherry Studio)
-1. Sign in at [socialtoai.app/sign-in/](https://socialtoai.app/sign-in/) to claim **100 free credits**.
+1. Sign in at [socialtoai.app/sign-in/](https://socialtoai.app/sign-in/) to claim **50 free credits**.
 2. Create an API key (`stai_live_...`) in [Console → API Keys](https://socialtoai.app/console/keys/).
 3. Paste into your client's MCP configuration (for Google Antigravity `~/.gemini/config/mcp_config.json`, use `"serverUrl"` instead of `"url"`):
 
