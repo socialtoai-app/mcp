@@ -1,10 +1,10 @@
 {
   "name": "@socialtoai-app/mcp",
   "version": "1.2.0",
-  "description": "Official MCP stdio-to-HTTP bridge, examples, and Agent Skills for SocialToAI.app (18 social platforms + 2 ad libraries, 242+ live endpoints).",
+  "description": "Official MCP stdio-to-HTTP bridge, examples, and Agent Skills for SocialAgentAPI (18 social platforms + 2 ad libraries, 242+ live endpoints).",
   "type": "module",
   "license": "MIT",
-  "homepage": "https://socialtoai.app/",
+  "homepage": "https://socialagentapi.com/",
   "repository": {
     "type": "git",
     "url": "https://github.com/socialtoai-app/mcp.git"

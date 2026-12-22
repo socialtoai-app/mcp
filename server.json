@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "app.socialtoai/socialtoai-app",
-  "title": "SocialToAI.app",
-  "description": "Xiaohongshu (RedNote), Douyin, WeChat, TikTok, X, Reddit & 18 social platforms MCP server. 50 free credits.",
-  "websiteUrl": "https://socialtoai.app/",
+  "name": "com.socialagentapi/mcp",
+  "title": "SocialAgentAPI",
+  "description": "Xiaohongshu (RedNote), Douyin, WeChat, TikTok, X, Reddit & 18 social platforms MCP server (formerly SocialToAI / socialtoai.app). 50 free credits.",
+  "websiteUrl": "https://socialagentapi.com/",
   "repository": {
     "url": "https://github.com/socialtoai-app/mcp",
     "source": "github"
@@ -12,11 +12,11 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://socialtoai.app/mcp",
+      "url": "https://socialagentapi.com/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "OAuth 2.0 Bearer token (auto-issued via /.well-known/oauth-authorization-server with 1h refresh_token rotation) or API key (Bearer stai_live_...) from https://socialtoai.app/console/.",
+          "description": "OAuth 2.0 Bearer token (auto-issued via /.well-known/oauth-authorization-server with 1h refresh_token rotation) or API key (Bearer stai_live_...) from https://socialagentapi.com/console/.",
           "isSecret": true
         }
       ]
@@ -24,8 +24,15 @@
   ],
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
-      "auth": ["oauth2_pkce_refresh", "bearer_api_key", "x_api_key"],
-      "payment_methods": ["alipay", "card"],
+      "auth": [
+        "oauth2_pkce_refresh",
+        "bearer_api_key",
+        "x_api_key"
+      ],
+      "payment_methods": [
+        "alipay",
+        "card"
+      ],
       "free_signup_credits": 50,
       "live_capabilities": 244,
       "tools": [
@@ -48,7 +55,8 @@
         "research",
         "watch",
         "watch_news"
-      ]
+      ],
+      "formerly": "socialtoai.app"
     }
   }
 }

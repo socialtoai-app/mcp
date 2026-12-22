@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Thin zero-dependency stdio -> Streamable HTTP bridge for https://socialtoai.app/mcp
+ * Thin zero-dependency stdio -> Streamable HTTP bridge for https://socialagentapi.com/mcp
  * Usage: SOCIALTOAI_API_KEY=stai_live_... node bin/mcp-proxy.mjs
  *
  * Without SOCIALTOAI_API_KEY the bridge still answers initialize / tools/list from the bundled
@@ -9,12 +9,12 @@
 import fs from 'node:fs';
 import readline from 'node:readline';
 
-const ENDPOINT = process.env.SOCIALTOAI_MCP_URL || 'https://socialtoai.app/mcp';
+const ENDPOINT = process.env.SOCIALTOAI_MCP_URL || 'https://socialagentapi.com/mcp';
 const API_KEY = process.env.SOCIALTOAI_API_KEY || '';
 const VERSION = '1.2.0';
 const VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26'];
 const TOOLS = JSON.parse(fs.readFileSync(new URL('./tools-schema.json', import.meta.url), 'utf8'));
-const KEY_HELP = 'Set SOCIALTOAI_API_KEY (get one at https://socialtoai.app/console/keys/) or connect your client directly to https://socialtoai.app/mcp.';
+const KEY_HELP = 'Set SOCIALTOAI_API_KEY (get one at https://socialagentapi.com/console/keys/) or connect your client directly to https://socialagentapi.com/mcp.';
 
 if (!API_KEY) process.stderr.write(`[socialtoai-app-mcp] No API key: introspection only. ${KEY_HELP}\n`);
 

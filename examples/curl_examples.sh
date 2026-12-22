@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# SocialToAI.app REST API cURL examples
+# SocialAgentAPI REST API cURL examples
 # Set your key first: export SOCIALTOAI_API_KEY="stai_live_..."
 set -euo pipefail
 
-BASE="https://socialtoai.app"
+BASE="https://socialagentapi.com"
 
 # 1. Free: inspect all 242+ live capabilities & prices (no API key needed)
 curl -s "$BASE/v1/capabilities" | head -c 500

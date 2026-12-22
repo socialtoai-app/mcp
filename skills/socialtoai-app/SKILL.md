@@ -3,12 +3,12 @@ name: socialtoai-app
 description: >-
   Query live public social media data, comments, creator profiles, ad libraries,
   watermark-free media, and video transcripts across 18 global and Chinese
-  platforms via SocialToAI.app MCP (https://socialtoai.app/mcp).
+  platforms via SocialAgentAPI MCP (https://socialagentapi.com/mcp).
 ---
 
-# SocialToAI.app Social Data Skill
+# SocialAgentAPI Social Data Skill
 
-Use the `socialtoai-app` MCP server (`https://socialtoai.app/mcp`) whenever the user asks to research, monitor, or extract public content from Xiaohongshu (RedNote), Douyin, TikTok, Instagram, X (Twitter), Reddit, YouTube, Bilibili, Weibo, Zhihu, Kuaishou, WeChat Articles, WeChat Channels, Facebook, Pinterest, LinkedIn, Threads, Telegram, Meta Ad Library, or Google Ads Transparency.
+Use the `socialtoai-app` MCP server (`https://socialagentapi.com/mcp`) whenever the user asks to research, monitor, or extract public content from Xiaohongshu (RedNote), Douyin, TikTok, Instagram, X (Twitter), Reddit, YouTube, Bilibili, Weibo, Zhihu, Kuaishou, WeChat Articles, WeChat Channels, Facebook, Pinterest, LinkedIn, Threads, Telegram, Meta Ad Library, or Google Ads Transparency.
 
 ## Workflow
 1. **Discover first (free)**: Call `find` or `capabilities` when unsure which `platform` / `action` / `op` matches the request or how many credits it costs.

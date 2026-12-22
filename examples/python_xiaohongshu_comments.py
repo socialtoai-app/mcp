@@ -1,10 +1,10 @@
-"""Analyze public Xiaohongshu / Douyin / TikTok / X / YouTube post comments via SocialToAI.app."""
+"""Analyze public Xiaohongshu / Douyin / TikTok / X / YouTube post comments via SocialAgentAPI."""
 import os
 import uuid
 import requests
 
 API_KEY = os.environ["SOCIALTOAI_API_KEY"]
-BASE = "https://socialtoai.app"
+BASE = "https://socialagentapi.com"
 
 def run_comment_insights(targets: list[str], focus: str = "", scale: str = "small"):
     headers = {

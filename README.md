@@ -1,9 +1,11 @@
-# SocialToAI.app MCP Server & API
+# SocialAgentAPI MCP Server & API
 
-[![Website](https://img.shields.io/badge/Website-socialtoai.app-111111?style=flat-square)](https://socialtoai.app/)
-[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-2563eb?style=flat-square)](https://socialtoai.app/mcp/)
-[![Capabilities](https://img.shields.io/badge/Live%20Endpoints-244%2B-16a34a?style=flat-square)](https://socialtoai.app/v1/capabilities)
+[![Website](https://img.shields.io/badge/Website-socialagentapi.com-111111?style=flat-square)](https://socialagentapi.com/)
+[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-2563eb?style=flat-square)](https://socialagentapi.com/mcp/)
+[![Capabilities](https://img.shields.io/badge/Live%20Endpoints-244%2B-16a34a?style=flat-square)](https://socialagentapi.com/v1/capabilities)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
+
+> **Brand upgrade:** Formerly **SocialToAI** (socialtoai.app). Existing socialtoai.app/mcp and socialtoai.app/v1/* endpoints continue working seamlessly with zero changes required.
 
 [![socialtoai-app/mcp MCP server](https://glama.ai/mcp/servers/socialtoai-app/mcp/badges/score.svg)](https://glama.ai/mcp/servers/socialtoai-app/mcp)
 
@@ -12,22 +14,22 @@
 **One MCP server & REST API for 18 global + Chinese social media platforms and 2 ad libraries.**
 Let ChatGPT, Claude, Claude Code, Cursor, Antigravity, Windsurf, Cline, Codex, Dify, Coze, n8n, OpenClaw, and your scripts read live public posts, comments, profiles, trending feeds, watermark-free media, and video transcripts — **pay per call, failed calls cost 0**.
 
-- **50 Free Credits on Sign-up** — email OTP or Google sign-in at [socialtoai.app/sign-in/](https://socialtoai.app/sign-in/), no credit card required, credits never expire.
+- **50 Free Credits on Sign-up** — email OTP or Google sign-in at [socialagentapi.com/sign-in/](https://socialagentapi.com/sign-in/), no credit card required, credits never expire.
 - **Alipay & International Card** — prepaid USD credit packs via Waffo Checkout (from $5, bonus packs at $50 +33% / $200 +67%, no overseas credit card required).
-- **244+ Live Endpoints** — inspect real-time availability and credit costs free without a key at [`GET https://socialtoai.app/v1/capabilities`](https://socialtoai.app/v1/capabilities).
+- **244+ Live Endpoints** — inspect real-time availability and credit costs free without a key at [`GET https://socialagentapi.com/v1/capabilities`](https://socialagentapi.com/v1/capabilities).
 
 ### 30-Second One-Command Setup (No Manual API Keys)
 
-Auto-connect **Claude Desktop, Claude Code, Cursor, Windsurf & Antigravity** with a single command — no JSON editing or manual API key copying ([interactive wizard](https://socialtoai.app/start/)):
+Auto-connect **Claude Desktop, Claude Code, Cursor, Windsurf & Antigravity** with a single command — no JSON editing or manual API key copying ([interactive wizard](https://socialagentapi.com/start/)):
 
 ```bash
 # macOS / Linux
-curl -fsSL https://socialtoai.app/install.sh | bash
+curl -fsSL https://socialagentapi.com/install.sh | bash
 ```
 
 ```powershell
 # Windows (PowerShell)
-irm https://socialtoai.app/install.ps1 | iex
+irm https://socialagentapi.com/install.ps1 | iex
 ```
 
 > **Xiaohongshu (RedNote / 小红书) & Douyin (抖音) Highlights**: Search notes/videos, read comments & replies, extract creator profiles & recent posts, pull video transcripts, and resolve `xhslink.cn` / `v.douyin.com` short links. See also [`socialtoai-app/xiaohongshu-douyin-mcp`](https://github.com/socialtoai-app/xiaohongshu-douyin-mcp).
@@ -46,21 +48,21 @@ irm https://socialtoai.app/install.ps1 | iex
 
 ## Quick Setup (Streamable HTTP MCP)
 
-**Remote MCP URL:** `https://socialtoai.app/mcp`
+**Remote MCP URL:** `https://socialagentapi.com/mcp`
 
 ### Option A — OAuth 2.0 (ChatGPT, Claude, Clients with MCP OAuth)
-Add `https://socialtoai.app/mcp` as a remote MCP server. The server exposes full OAuth 2.0 discovery (`/.well-known/oauth-authorization-server`), dynamic client registration (`/oauth/register`), and 1-hour access tokens with automatic `refresh_token` rotation.
+Add `https://socialagentapi.com/mcp` as a remote MCP server. The server exposes full OAuth 2.0 discovery (`/.well-known/oauth-authorization-server`), dynamic client registration (`/oauth/register`), and 1-hour access tokens with automatic `refresh_token` rotation.
 
 ### Option B — API Key (Cursor, Antigravity, Windsurf, Cline, Claude Code, Codex, OpenClaw, Cherry Studio)
-1. Sign in at [socialtoai.app/sign-in/](https://socialtoai.app/sign-in/) to claim **50 free credits**.
-2. Create an API key (`stai_live_...`) in [Console → API Keys](https://socialtoai.app/console/keys/).
+1. Sign in at [socialagentapi.com/sign-in/](https://socialagentapi.com/sign-in/) to claim **50 free credits**.
+2. Create an API key (`stai_live_...`) in [Console → API Keys](https://socialagentapi.com/console/keys/).
 3. Paste into your client's MCP configuration (for Google Antigravity `~/.gemini/config/mcp_config.json`, use `"serverUrl"` instead of `"url"`):
 
 ```json
 {
   "mcpServers": {
     "socialtoai-app": {
-      "url": "https://socialtoai.app/mcp",
+      "url": "https://socialagentapi.com/mcp",
       "headers": {
         "Authorization": "Bearer YOUR_SOCIALTOAI_API_KEY"
       }
@@ -70,7 +72,7 @@ Add `https://socialtoai.app/mcp` as a remote MCP server. The server exposes full
 ```
 
 ### Option C — Local `stdio` Bridge (for stdio-only MCP clients)
-If your client only supports local `stdio` MCP servers, run the zero-dependency thin bridge included in this repo (forwards JSON-RPC directly to `https://socialtoai.app/mcp`):
+If your client only supports local `stdio` MCP servers, run the zero-dependency thin bridge included in this repo (forwards JSON-RPC directly to `https://socialagentapi.com/mcp`):
 
 ```json
 {
@@ -87,7 +89,7 @@ If your client only supports local `stdio` MCP servers, run the zero-dependency 
 ```
 
 Client-specific guides:
-[ChatGPT](https://socialtoai.app/connect/chatgpt/) · [Claude](https://socialtoai.app/connect/claude/) · [Claude Code](https://socialtoai.app/connect/claude-code/) · [Cursor](https://socialtoai.app/connect/cursor/) · [Antigravity](https://socialtoai.app/connect/antigravity/) · [Windsurf](https://socialtoai.app/connect/windsurf/) · [Cline](https://socialtoai.app/connect/cline/) · [Codex](https://socialtoai.app/connect/codex/) · [Dify](https://socialtoai.app/connect/dify/) · [Coze](https://socialtoai.app/connect/coze/) · [n8n](https://socialtoai.app/connect/n8n/) · [OpenClaw](https://socialtoai.app/connect/openclaw/) · [Cherry Studio](https://socialtoai.app/connect/cherry-studio/)
+[ChatGPT](https://socialagentapi.com/connect/chatgpt/) · [Claude](https://socialagentapi.com/connect/claude/) · [Claude Code](https://socialagentapi.com/connect/claude-code/) · [Cursor](https://socialagentapi.com/connect/cursor/) · [Antigravity](https://socialagentapi.com/connect/antigravity/) · [Windsurf](https://socialagentapi.com/connect/windsurf/) · [Cline](https://socialagentapi.com/connect/cline/) · [Codex](https://socialagentapi.com/connect/codex/) · [Dify](https://socialagentapi.com/connect/dify/) · [Coze](https://socialagentapi.com/connect/coze/) · [n8n](https://socialagentapi.com/connect/n8n/) · [OpenClaw](https://socialagentapi.com/connect/openclaw/) · [Cherry Studio](https://socialagentapi.com/connect/cherry-studio/)
 
 ---
 
@@ -119,7 +121,7 @@ Client-specific guides:
 ## REST API Quickstart
 
 ```bash
-curl -X POST "https://socialtoai.app/v1/search" \
+curl -X POST "https://socialagentapi.com/v1/search" \
   -H "Authorization: Bearer $SOCIALTOAI_API_KEY" \
   -H "Content-Type: application/json" \
   -H "Idempotency-Key: $(uuidgen)" \
@@ -136,7 +138,7 @@ More runnable examples live in [`./examples/`](./examples/):
 ## Agent Skills
 
 Install reusable research workflows from [`./skills/`](./skills/) into Claude Code, Cursor, Codex, or OpenClaw:
-- [`skills/socialtoai-app/SKILL.md`](./skills/socialtoai-app/SKILL.md) — General 18-platform SocialToAI.app MCP usage guide
+- [`skills/socialtoai-app/SKILL.md`](./skills/socialtoai-app/SKILL.md) — General 18-platform SocialAgentAPI MCP usage guide
 - [`skills/xiaohongshu-comment-drivers/SKILL.md`](./skills/xiaohongshu-comment-drivers/SKILL.md) — Extract buying drivers & complaints from Xiaohongshu comments
 - [`skills/xiaohongshu-competitor-notes/SKILL.md`](./skills/xiaohongshu-competitor-notes/SKILL.md) — Audit competitor Xiaohongshu content performance
 - [`skills/douyin-comment-pain-points/SKILL.md`](./skills/douyin-comment-pain-points/SKILL.md) — Mine product pain points from Douyin video comments
@@ -158,12 +160,12 @@ Install reusable research workflows from [`./skills/`](./skills/) into Claude Co
 ---
 
 ## Links & Live Metadata
-- Website: https://socialtoai.app/
-- Live Capabilities JSON (no key): https://socialtoai.app/v1/capabilities
-- Live System Status (no key): https://socialtoai.app/v1/status
-- LLM Documentation: https://socialtoai.app/llms.txt · https://socialtoai.app/llms-full.txt
-- MCP Server Card: https://socialtoai.app/.well-known/mcp/server.json
-- Support: `support@socialtoai.app`
+- Website: https://socialagentapi.com/
+- Live Capabilities JSON (no key): https://socialagentapi.com/v1/capabilities
+- Live System Status (no key): https://socialagentapi.com/v1/status
+- LLM Documentation: https://socialagentapi.com/llms.txt · https://socialagentapi.com/llms-full.txt
+- MCP Server Card: https://socialagentapi.com/.well-known/mcp/server.json
+- Support: `contact@socialagentapi.com`
 
 ## License
 MIT — see [LICENSE](./LICENSE).
